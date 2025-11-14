@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1 class="title">🌦️ Weather Now</h1>
+
+    <div class="card glass">
+      <div class="search">
+        <input
+          type="text"
+          id="locationInput"
+          placeholder="Enter city name..."
+        />
+        <button id="getWeatherBtn">Search</button>
+      </div>
+
+      <div id="weatherResult" class="weather hidden">
+        <h2 id="cityName"></h2>
+        <img id="weatherIcon" alt="Weather Icon" />
+        <p id="temperature"></p>
+        <p id="condition"></p>
+      </div>
+
+      <p id="errorMsg" class="error"></p>
+    </div>
+
+    <footer>Made with ❤️ by Aksra</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
